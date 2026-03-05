@@ -448,6 +448,7 @@ raise
 procedure Main;
 begin
   raise a;
+  raise;
 end;
 
 ---
@@ -458,6 +459,7 @@ end;
     (block
       (kBegin)
       (raise (kRaise) (identifier))
+      (raise (kRaise))
       (kEnd))))
 
 ===
