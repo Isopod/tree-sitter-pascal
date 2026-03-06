@@ -462,6 +462,8 @@ type
 
     property b[c, d: e; f: g]: h read i write j;
     property b[c: d]: e read f write g; default;
+
+    property b;
   end;
 
 ---
@@ -510,6 +512,7 @@ type
           (kRead) (identifier)
           (kWrite) (identifier)
           (procAttribute (kDefault)))
+        (declProp (kProperty) (identifier))
         (kEnd)))))
 
 ===
