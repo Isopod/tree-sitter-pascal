@@ -9184,7 +9184,7 @@
     },
     "kSealed": {
       "type": "PATTERN",
-      "value": "[sS][eE][lL][eE][dD]"
+      "value": "[sS][eE][aA][lL][eE][dD]"
     },
     "kDynamic": {
       "type": "PATTERN",
@@ -9280,7 +9280,7 @@
     },
     "kSafecall": {
       "type": "PATTERN",
-      "value": "[sS][aA][fF][eE][cC][aA][lL]"
+      "value": "[sS][aA][fF][eE][cC][aA][lL][lL]"
     },
     "kAssembler": {
       "type": "PATTERN",
