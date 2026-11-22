@@ -4006,8 +4006,7 @@
               "type": "ALIAS",
               "content": {
                 "type": "PATTERN",
-                "value": "\\{\\$if[^}]*\\}",
-                "flags": "i"
+                "value": "\\{\\$[iI][fF][^}]*\\}"
               },
               "named": true,
               "value": "pp"
@@ -4058,8 +4057,7 @@
                     "type": "ALIAS",
                     "content": {
                       "type": "PATTERN",
-                      "value": "\\{\\$else[^}]*\\}",
-                      "flags": "i"
+                      "value": "\\{\\$[eE][lL][sS][eE][^}]*\\}"
                     },
                     "named": true,
                     "value": "pp"
@@ -4108,8 +4106,7 @@
               "type": "ALIAS",
               "content": {
                 "type": "PATTERN",
-                "value": "\\{\\$end[^}]*\\}",
-                "flags": "i"
+                "value": "\\{\\$[eE][nN][dD][^}]*\\}"
               },
               "named": true,
               "value": "pp"
@@ -4765,8 +4762,7 @@
                   "type": "ALIAS",
                   "content": {
                     "type": "PATTERN",
-                    "value": "\\{\\$if[^}]*\\}",
-                    "flags": "i"
+                    "value": "\\{\\$[iI][fF][^}]*\\}"
                   },
                   "named": true,
                   "value": "pp"
@@ -4827,8 +4823,7 @@
                         "type": "ALIAS",
                         "content": {
                           "type": "PATTERN",
-                          "value": "\\{\\$else[^}]*\\}",
-                          "flags": "i"
+                          "value": "\\{\\$[eE][lL][sS][eE][^}]*\\}"
                         },
                         "named": true,
                         "value": "pp"
@@ -4887,8 +4882,7 @@
                   "type": "ALIAS",
                   "content": {
                     "type": "PATTERN",
-                    "value": "\\{\\$end[^}]*\\}",
-                    "flags": "i"
+                    "value": "\\{\\$[eE][nN][dD][^}]*\\}"
                   },
                   "named": true,
                   "value": "pp"
@@ -8746,48 +8740,39 @@
     },
     "kProgram": {
       "type": "PATTERN",
-      "value": "program",
-      "flags": "i"
+      "value": "[pP][rR][oO][gG][rR][aA][mM]"
     },
     "kLibrary": {
       "type": "PATTERN",
-      "value": "library",
-      "flags": "i"
+      "value": "[lL][iI][bB][rR][aA][rR][yY]"
     },
     "kUnit": {
       "type": "PATTERN",
-      "value": "unit",
-      "flags": "i"
+      "value": "[uU][nN][iI][tT]"
     },
     "kUses": {
       "type": "PATTERN",
-      "value": "uses",
-      "flags": "i"
+      "value": "[uU][sS][eE][sS]"
     },
     "kInterface": {
       "type": "PATTERN",
-      "value": "interface",
-      "flags": "i"
+      "value": "[iI][nN][tT][eE][rR][fF][aA][cC][eE]"
     },
     "kDispInterface": {
       "type": "PATTERN",
-      "value": "dispinterface",
-      "flags": "i"
+      "value": "[dD][iI][sS][pP][iI][nN][tT][eE][rR][fF][aA][cC][eE]"
     },
     "kImplementation": {
       "type": "PATTERN",
-      "value": "implementation",
-      "flags": "i"
+      "value": "[iI][mM][pP][lL][eE][mM][eE][nN][tT][aA][tT][iI][oO][nN]"
     },
     "kInitialization": {
       "type": "PATTERN",
-      "value": "initialization",
-      "flags": "i"
+      "value": "[iI][nN][iI][tT][iI][aA][lL][iI][zZ][aA][tT][iI][oO][nN]"
     },
     "kFinalization": {
       "type": "PATTERN",
-      "value": "finalization",
-      "flags": "i"
+      "value": "[fF][iI][nN][aA][lL][iI][zZ][aA][tT][iI][oO][nN]"
     },
     "kEndDot": {
       "type": "STRING",
@@ -8795,188 +8780,151 @@
     },
     "kBegin": {
       "type": "PATTERN",
-      "value": "begin",
-      "flags": "i"
+      "value": "[bB][eE][gG][iI][nN]"
     },
     "kEnd": {
       "type": "PATTERN",
-      "value": "end",
-      "flags": "i"
+      "value": "[eE][nN][dD]"
     },
     "kAsm": {
       "type": "PATTERN",
-      "value": "asm",
-      "flags": "i"
+      "value": "[aA][sS][mM]"
     },
     "kVar": {
       "type": "PATTERN",
-      "value": "var",
-      "flags": "i"
+      "value": "[vV][aA][rR]"
     },
     "kThreadvar": {
       "type": "PATTERN",
-      "value": "threadvar",
-      "flags": "i"
+      "value": "[tT][hH][rR][eE][aA][dD][vV][aA][rR]"
     },
     "kConst": {
       "type": "PATTERN",
-      "value": "const",
-      "flags": "i"
+      "value": "[cC][oO][nN][sS][tT]"
     },
     "kConstref": {
       "type": "PATTERN",
-      "value": "constref",
-      "flags": "i"
+      "value": "[cC][oO][nN][sS][tT][rR][eE][fF]"
     },
     "kResourcestring": {
       "type": "PATTERN",
-      "value": "resourcestring",
-      "flags": "i"
+      "value": "[rR][eE][sS][oO][uU][rR][cC][eE][sS][tT][rR][iI][nN][gG]"
     },
     "kOut": {
       "type": "PATTERN",
-      "value": "out",
-      "flags": "i"
+      "value": "[oO][uU][tT]"
     },
     "kType": {
       "type": "PATTERN",
-      "value": "type",
-      "flags": "i"
+      "value": "[tT][yY][pP][eE]"
     },
     "kLabel": {
       "type": "PATTERN",
-      "value": "label",
-      "flags": "i"
+      "value": "[lL][aA][bB][eE][lL]"
     },
     "kExports": {
       "type": "PATTERN",
-      "value": "exports",
-      "flags": "i"
+      "value": "[eE][xX][pP][oO][rR][tT][sS]"
     },
     "kAbsolute": {
       "type": "PATTERN",
-      "value": "absolute",
-      "flags": "i"
+      "value": "[aA][bB][sS][oO][lL][uU][tT][eE]"
     },
     "kProperty": {
       "type": "PATTERN",
-      "value": "property",
-      "flags": "i"
+      "value": "[pP][rR][oO][pP][eE][rR][tT][yY]"
     },
     "kRead": {
       "type": "PATTERN",
-      "value": "read",
-      "flags": "i"
+      "value": "[rR][eE][aA][dD]"
     },
     "kWrite": {
       "type": "PATTERN",
-      "value": "write",
-      "flags": "i"
+      "value": "[wW][rR][iI][tT][eE]"
     },
     "kImplements": {
       "type": "PATTERN",
-      "value": "implements",
-      "flags": "i"
+      "value": "[iI][mM][pP][lL][eE][mM][eE][nN][tT][sS]"
     },
     "kDefault": {
       "type": "PATTERN",
-      "value": "default",
-      "flags": "i"
+      "value": "[dD][eE][fF][aA][uU][lL][tT]"
     },
     "kNodefault": {
       "type": "PATTERN",
-      "value": "nodefault",
-      "flags": "i"
+      "value": "[nN][oO][dD][eE][fF][aA][uU][lL][tT]"
     },
     "kStored": {
       "type": "PATTERN",
-      "value": "stored",
-      "flags": "i"
+      "value": "[sS][tT][oO][rR][eE][dD]"
     },
     "kIndex": {
       "type": "PATTERN",
-      "value": "index",
-      "flags": "i"
+      "value": "[iI][nN][dD][eE][xX]"
     },
     "kDispId": {
       "type": "PATTERN",
-      "value": "dispid",
-      "flags": "i"
+      "value": "[dD][iI][sS][pP][iI][dD]"
     },
     "kClass": {
       "type": "PATTERN",
-      "value": "class",
-      "flags": "i"
+      "value": "[cC][lL][aA][sS][sS]"
     },
     "kObject": {
       "type": "PATTERN",
-      "value": "object",
-      "flags": "i"
+      "value": "[oO][bB][jJ][eE][cC][tT]"
     },
     "kRecord": {
       "type": "PATTERN",
-      "value": "record",
-      "flags": "i"
+      "value": "[rR][eE][cC][oO][rR][dD]"
     },
     "kObjcclass": {
       "type": "PATTERN",
-      "value": "objcclass",
-      "flags": "i"
+      "value": "[oO][bB][jJ][cC][cC][lL][aA][sS][sS]"
     },
     "kObjccategory": {
       "type": "PATTERN",
-      "value": "objccategory",
-      "flags": "i"
+      "value": "[oO][bB][jJ][cC][cC][aA][tT][eE][gG][oO][rR][yY]"
     },
     "kObjcprotocol": {
       "type": "PATTERN",
-      "value": "objcprotocol",
-      "flags": "i"
+      "value": "[oO][bB][jJ][cC][pP][rR][oO][tT][oO][cC][oO][lL]"
     },
     "kArray": {
       "type": "PATTERN",
-      "value": "array",
-      "flags": "i"
+      "value": "[aA][rR][rR][aA][yY]"
     },
     "kFile": {
       "type": "PATTERN",
-      "value": "file",
-      "flags": "i"
+      "value": "[fF][iI][lL][eE]"
     },
     "kString": {
       "type": "PATTERN",
-      "value": "string",
-      "flags": "i"
+      "value": "[sS][tT][rR][iI][nN][gG]"
     },
     "kSet": {
       "type": "PATTERN",
-      "value": "set",
-      "flags": "i"
+      "value": "[sS][eE][tT]"
     },
     "kOf": {
       "type": "PATTERN",
-      "value": "of",
-      "flags": "i"
+      "value": "[oO][fF]"
     },
     "kHelper": {
       "type": "PATTERN",
-      "value": "helper",
-      "flags": "i"
+      "value": "[hH][eE][lL][pP][eE][rR]"
     },
     "kPacked": {
       "type": "PATTERN",
-      "value": "packed",
-      "flags": "i"
+      "value": "[pP][aA][cC][kK][eE][dD]"
     },
     "kGeneric": {
       "type": "PATTERN",
-      "value": "generic",
-      "flags": "i"
+      "value": "[gG][eE][nN][eE][rR][iI][cC]"
     },
     "kSpecialize": {
       "type": "PATTERN",
-      "value": "specialize",
-      "flags": "i"
+      "value": "[sS][pP][eE][cC][iI][aA][lL][iI][zZ][eE]"
     },
     "kDot": {
       "type": "STRING",
@@ -9052,478 +9000,383 @@
     },
     "kOr": {
       "type": "PATTERN",
-      "value": "or",
-      "flags": "i"
+      "value": "[oO][rR]"
     },
     "kXor": {
       "type": "PATTERN",
-      "value": "xor",
-      "flags": "i"
+      "value": "[xX][oO][rR]"
     },
     "kDiv": {
       "type": "PATTERN",
-      "value": "div",
-      "flags": "i"
+      "value": "[dD][iI][vV]"
     },
     "kMod": {
       "type": "PATTERN",
-      "value": "mod",
-      "flags": "i"
+      "value": "[mM][oO][dD]"
     },
     "kAnd": {
       "type": "PATTERN",
-      "value": "and",
-      "flags": "i"
+      "value": "[aA][nN][dD]"
     },
     "kShl": {
       "type": "PATTERN",
-      "value": "shl",
-      "flags": "i"
+      "value": "[sS][hH][lL]"
     },
     "kShr": {
       "type": "PATTERN",
-      "value": "shr",
-      "flags": "i"
+      "value": "[sS][hH][rR]"
     },
     "kNot": {
       "type": "PATTERN",
-      "value": "not",
-      "flags": "i"
+      "value": "[nN][oO][tT]"
     },
     "kIs": {
       "type": "PATTERN",
-      "value": "is",
-      "flags": "i"
+      "value": "[iI][sS]"
     },
     "kAs": {
       "type": "PATTERN",
-      "value": "as",
-      "flags": "i"
+      "value": "[aA][sS]"
     },
     "kIn": {
       "type": "PATTERN",
-      "value": "in",
-      "flags": "i"
+      "value": "[iI][nN]"
     },
     "kFor": {
       "type": "PATTERN",
-      "value": "for",
-      "flags": "i"
+      "value": "[fF][oO][rR]"
     },
     "kTo": {
       "type": "PATTERN",
-      "value": "to",
-      "flags": "i"
+      "value": "[tT][oO]"
     },
     "kDownto": {
       "type": "PATTERN",
-      "value": "downto",
-      "flags": "i"
+      "value": "[dD][oO][wW][nN][tT][oO]"
     },
     "kIf": {
       "type": "PATTERN",
-      "value": "if",
-      "flags": "i"
+      "value": "[iI][fF]"
     },
     "kThen": {
       "type": "PATTERN",
-      "value": "then",
-      "flags": "i"
+      "value": "[tT][hH][eE][nN]"
     },
     "kElse": {
       "type": "PATTERN",
-      "value": "else",
-      "flags": "i"
+      "value": "[eE][lL][sS][eE]"
     },
     "kDo": {
       "type": "PATTERN",
-      "value": "do",
-      "flags": "i"
+      "value": "[dD][oO]"
     },
     "kWhile": {
       "type": "PATTERN",
-      "value": "while",
-      "flags": "i"
+      "value": "[wW][hH][iI][lL][eE]"
     },
     "kRepeat": {
       "type": "PATTERN",
-      "value": "repeat",
-      "flags": "i"
+      "value": "[rR][eE][pP][eE][aA][tT]"
     },
     "kUntil": {
       "type": "PATTERN",
-      "value": "until",
-      "flags": "i"
+      "value": "[uU][nN][tT][iI][lL]"
     },
     "kTry": {
       "type": "PATTERN",
-      "value": "try",
-      "flags": "i"
+      "value": "[tT][rR][yY]"
     },
     "kExcept": {
       "type": "PATTERN",
-      "value": "except",
-      "flags": "i"
+      "value": "[eE][xX][cC][eE][pP][tT]"
     },
     "kFinally": {
       "type": "PATTERN",
-      "value": "finally",
-      "flags": "i"
+      "value": "[fF][iI][nN][aA][lL][lL][yY]"
     },
     "kRaise": {
       "type": "PATTERN",
-      "value": "raise",
-      "flags": "i"
+      "value": "[rR][aA][iI][sS][eE]"
     },
     "kOn": {
       "type": "PATTERN",
-      "value": "on",
-      "flags": "i"
+      "value": "[oO][nN]"
     },
     "kCase": {
       "type": "PATTERN",
-      "value": "case",
-      "flags": "i"
+      "value": "[cC][aA][sS][eE]"
     },
     "kWith": {
       "type": "PATTERN",
-      "value": "with",
-      "flags": "i"
+      "value": "[wW][iI][tT][hH]"
     },
     "kGoto": {
       "type": "PATTERN",
-      "value": "goto",
-      "flags": "i"
+      "value": "[gG][oO][tT][oO]"
     },
     "kFunction": {
       "type": "PATTERN",
-      "value": "function",
-      "flags": "i"
+      "value": "[fF][uU][nN][cC][tT][iI][oO][nN]"
     },
     "kProcedure": {
       "type": "PATTERN",
-      "value": "procedure",
-      "flags": "i"
+      "value": "[pP][rR][oO][cC][eE][dD][uU][rR][eE]"
     },
     "kConstructor": {
       "type": "PATTERN",
-      "value": "constructor",
-      "flags": "i"
+      "value": "[cC][oO][nN][sS][tT][rR][uU][cC][tT][oO][rR]"
     },
     "kDestructor": {
       "type": "PATTERN",
-      "value": "destructor",
-      "flags": "i"
+      "value": "[dD][eE][sS][tT][rR][uU][cC][tT][oO][rR]"
     },
     "kOperator": {
       "type": "PATTERN",
-      "value": "operator",
-      "flags": "i"
+      "value": "[oO][pP][eE][rR][aA][tT][oO][rR]"
     },
     "kReference": {
       "type": "PATTERN",
-      "value": "reference",
-      "flags": "i"
+      "value": "[rR][eE][fF][eE][rR][eE][nN][cC][eE]"
     },
     "kPublished": {
       "type": "PATTERN",
-      "value": "published",
-      "flags": "i"
+      "value": "[pP][uU][bB][lL][iI][sS][hH][eE][dD]"
     },
     "kPublic": {
       "type": "PATTERN",
-      "value": "public",
-      "flags": "i"
+      "value": "[pP][uU][bB][lL][iI][cC]"
     },
     "kProtected": {
       "type": "PATTERN",
-      "value": "protected",
-      "flags": "i"
+      "value": "[pP][rR][oO][tT][eE][cC][tT][eE][dD]"
     },
     "kPrivate": {
       "type": "PATTERN",
-      "value": "private",
-      "flags": "i"
+      "value": "[pP][rR][iI][vV][aA][tT][eE]"
     },
     "kStrict": {
       "type": "PATTERN",
-      "value": "strict",
-      "flags": "i"
+      "value": "[sS][tT][rR][iI][cC][tT]"
     },
     "kRequired": {
       "type": "PATTERN",
-      "value": "required",
-      "flags": "i"
+      "value": "[rR][eE][qQ][uU][iI][rR][eE][dD]"
     },
     "kOptional": {
       "type": "PATTERN",
-      "value": "optional",
-      "flags": "i"
+      "value": "[oO][pP][tT][iI][oO][nN][aA][lL]"
     },
     "kForward": {
       "type": "PATTERN",
-      "value": "forward",
-      "flags": "i"
+      "value": "[fF][oO][rR][wW][aA][rR][dD]"
     },
     "kStatic": {
       "type": "PATTERN",
-      "value": "static",
-      "flags": "i"
+      "value": "[sS][tT][aA][tT][iI][cC]"
     },
     "kVirtual": {
       "type": "PATTERN",
-      "value": "virtual",
-      "flags": "i"
+      "value": "[vV][iI][rR][tT][uU][aA][lL]"
     },
     "kAbstract": {
       "type": "PATTERN",
-      "value": "abstract",
-      "flags": "i"
+      "value": "[aA][bB][sS][tT][rR][aA][cC][tT]"
     },
     "kSealed": {
       "type": "PATTERN",
-      "value": "seled",
-      "flags": "i"
+      "value": "[sS][eE][lL][eE][dD]"
     },
     "kDynamic": {
       "type": "PATTERN",
-      "value": "dynamic",
-      "flags": "i"
+      "value": "[dD][yY][nN][aA][mM][iI][cC]"
     },
     "kOverride": {
       "type": "PATTERN",
-      "value": "override",
-      "flags": "i"
+      "value": "[oO][vV][eE][rR][rR][iI][dD][eE]"
     },
     "kOverload": {
       "type": "PATTERN",
-      "value": "overload",
-      "flags": "i"
+      "value": "[oO][vV][eE][rR][lL][oO][aA][dD]"
     },
     "kReintroduce": {
       "type": "PATTERN",
-      "value": "reintroduce",
-      "flags": "i"
+      "value": "[rR][eE][iI][nN][tT][rR][oO][dD][uU][cC][eE]"
     },
     "kInherited": {
       "type": "PATTERN",
-      "value": "inherited",
-      "flags": "i"
+      "value": "[iI][nN][hH][eE][rR][iI][tT][eE][dD]"
     },
     "kInline": {
       "type": "PATTERN",
-      "value": "inline",
-      "flags": "i"
+      "value": "[iI][nN][lL][iI][nN][eE]"
     },
     "kStdcall": {
       "type": "PATTERN",
-      "value": "stdcall",
-      "flags": "i"
+      "value": "[sS][tT][dD][cC][aA][lL][lL]"
     },
     "kCdecl": {
       "type": "PATTERN",
-      "value": "cdecl",
-      "flags": "i"
+      "value": "[cC][dD][eE][cC][lL]"
     },
     "kCppdecl": {
       "type": "PATTERN",
-      "value": "cppdecl",
-      "flags": "i"
+      "value": "[cC][pP][pP][dD][eE][cC][lL]"
     },
     "kPascal": {
       "type": "PATTERN",
-      "value": "pascal",
-      "flags": "i"
+      "value": "[pP][aA][sS][cC][aA][lL]"
     },
     "kRegister": {
       "type": "PATTERN",
-      "value": "register",
-      "flags": "i"
+      "value": "[rR][eE][gG][iI][sS][tT][eE][rR]"
     },
     "kMwpascal": {
       "type": "PATTERN",
-      "value": "mwpascal",
-      "flags": "i"
+      "value": "[mM][wW][pP][aA][sS][cC][aA][lL]"
     },
     "kExternal": {
       "type": "PATTERN",
-      "value": "external",
-      "flags": "i"
+      "value": "[eE][xX][tT][eE][rR][nN][aA][lL]"
     },
     "kName": {
       "type": "PATTERN",
-      "value": "name",
-      "flags": "i"
+      "value": "[nN][aA][mM][eE]"
     },
     "kMessage": {
       "type": "PATTERN",
-      "value": "message",
-      "flags": "i"
+      "value": "[mM][eE][sS][sS][aA][gG][eE]"
     },
     "kDeprecated": {
       "type": "PATTERN",
-      "value": "deprecated",
-      "flags": "i"
+      "value": "[dD][eE][pP][rR][eE][cC][aA][tT][eE][dD]"
     },
     "kExperimental": {
       "type": "PATTERN",
-      "value": "experimental",
-      "flags": "i"
+      "value": "[eE][xX][pP][eE][rR][iI][mM][eE][nN][tT][aA][lL]"
     },
     "kPlatform": {
       "type": "PATTERN",
-      "value": "platform",
-      "flags": "i"
+      "value": "[pP][lL][aA][tT][fF][oO][rR][mM]"
     },
     "kUnimplemented": {
       "type": "PATTERN",
-      "value": "unimplemented",
-      "flags": "i"
+      "value": "[uU][nN][iI][mM][pP][lL][eE][mM][eE][nN][tT][eE][dD]"
     },
     "kCvar": {
       "type": "PATTERN",
-      "value": "cvar",
-      "flags": "i"
+      "value": "[cC][vV][aA][rR]"
     },
     "kExport": {
       "type": "PATTERN",
-      "value": "export",
-      "flags": "i"
+      "value": "[eE][xX][pP][oO][rR][tT]"
     },
     "kFar": {
       "type": "PATTERN",
-      "value": "far",
-      "flags": "i"
+      "value": "[fF][aA][rR]"
     },
     "kNear": {
       "type": "PATTERN",
-      "value": "near",
-      "flags": "i"
+      "value": "[nN][eE][aA][rR]"
     },
     "kSafecall": {
       "type": "PATTERN",
-      "value": "safecal",
-      "flags": "i"
+      "value": "[sS][aA][fF][eE][cC][aA][lL]"
     },
     "kAssembler": {
       "type": "PATTERN",
-      "value": "assembler",
-      "flags": "i"
+      "value": "[aA][sS][sS][eE][mM][bB][lL][eE][rR]"
     },
     "kNostackframe": {
       "type": "PATTERN",
-      "value": "nostackframe",
-      "flags": "i"
+      "value": "[nN][oO][sS][tT][aA][cC][kK][fF][rR][aA][mM][eE]"
     },
     "kInterrupt": {
       "type": "PATTERN",
-      "value": "interrupt",
-      "flags": "i"
+      "value": "[iI][nN][tT][eE][rR][rR][uU][pP][tT]"
     },
     "kNoreturn": {
       "type": "PATTERN",
-      "value": "noreturn",
-      "flags": "i"
+      "value": "[nN][oO][rR][eE][tT][uU][rR][nN]"
     },
     "kIocheck": {
       "type": "PATTERN",
-      "value": "iocheck",
-      "flags": "i"
+      "value": "[iI][oO][cC][hH][eE][cC][kK]"
     },
     "kLocal": {
       "type": "PATTERN",
-      "value": "local",
-      "flags": "i"
+      "value": "[lL][oO][cC][aA][lL]"
     },
     "kHardfloat": {
       "type": "PATTERN",
-      "value": "hardfloat",
-      "flags": "i"
+      "value": "[hH][aA][rR][dD][fF][lL][oO][aA][tT]"
     },
     "kSoftfloat": {
       "type": "PATTERN",
-      "value": "softfloat",
-      "flags": "i"
+      "value": "[sS][oO][fF][tT][fF][lL][oO][aA][tT]"
     },
     "kMs_abi_default": {
       "type": "PATTERN",
-      "value": "ms_abi_default",
-      "flags": "i"
+      "value": "[mM][sS]_[aA][bB][iI]_[dD][eE][fF][aA][uU][lL][tT]"
     },
     "kMs_abi_cdecl": {
       "type": "PATTERN",
-      "value": "ms_abi_cdecl",
-      "flags": "i"
+      "value": "[mM][sS]_[aA][bB][iI]_[cC][dD][eE][cC][lL]"
     },
     "kSaveregisters": {
       "type": "PATTERN",
-      "value": "saveregisters",
-      "flags": "i"
+      "value": "[sS][aA][vV][eE][rR][eE][gG][iI][sS][tT][eE][rR][sS]"
     },
     "kSysv_abi_default": {
       "type": "PATTERN",
-      "value": "sysv_abi_default",
-      "flags": "i"
+      "value": "[sS][yY][sS][vV]_[aA][bB][iI]_[dD][eE][fF][aA][uU][lL][tT]"
     },
     "kSysv_abi_cdecl": {
       "type": "PATTERN",
-      "value": "sysv_abi_cdecl",
-      "flags": "i"
+      "value": "[sS][yY][sS][vV]_[aA][bB][iI]_[cC][dD][eE][cC][lL]"
     },
     "kVectorcall": {
       "type": "PATTERN",
-      "value": "vectorcall",
-      "flags": "i"
+      "value": "[vV][eE][cC][tT][oO][rR][cC][aA][lL][lL]"
     },
     "kVarargs": {
       "type": "PATTERN",
-      "value": "varargs",
-      "flags": "i"
+      "value": "[vV][aA][rR][aA][rR][gG][sS]"
     },
     "kWinapi": {
       "type": "PATTERN",
-      "value": "winapi",
-      "flags": "i"
+      "value": "[wW][iI][nN][aA][pP][iI]"
     },
     "kAlias": {
       "type": "PATTERN",
-      "value": "alias",
-      "flags": "i"
+      "value": "[aA][lL][iI][aA][sS]"
     },
     "kDelayed": {
       "type": "PATTERN",
-      "value": "delayed",
-      "flags": "i"
+      "value": "[dD][eE][lL][aA][yY][eE][dD]"
     },
     "kNil": {
       "type": "PATTERN",
-      "value": "nil",
-      "flags": "i"
+      "value": "[nN][iI][lL]"
     },
     "kTrue": {
       "type": "PATTERN",
-      "value": "true",
-      "flags": "i"
+      "value": "[tT][rR][uU][eE]"
     },
     "kFalse": {
       "type": "PATTERN",
-      "value": "false",
-      "flags": "i"
+      "value": "[fF][aA][lL][sS][eE]"
     },
     "kIfdef": {
       "type": "PATTERN",
-      "value": "ifdef",
-      "flags": "i"
+      "value": "[iI][fF][dD][eE][fF]"
     },
     "kIfndef": {
       "type": "PATTERN",
-      "value": "ifndef",
-      "flags": "i"
+      "value": "[iI][fF][nN][dD][eE][fF]"
     },
     "kEndif": {
       "type": "PATTERN",
-      "value": "endif",
-      "flags": "i"
+      "value": "[eE][nN][dD][iI][fF]"
     },
     "identifier": {
       "type": "PATTERN",
