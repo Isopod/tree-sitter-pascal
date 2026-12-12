@@ -61,6 +61,21 @@ const
   d = 'Hello'#13#10'World';
   e = 'Hello'#$0c#$0a'World'#13#10;
 
+---
+
+(root
+  (declConsts (kConst)
+    (declConst (identifier)
+      (defaultValue (kEq) (literalString)))
+    (declConst (identifier)
+      (defaultValue (kEq) (literalString (literalChar))))
+    (declConst (identifier)
+      (defaultValue (kEq) (literalString (literalChar) (literalChar))))
+    (declConst (identifier)
+      (defaultValue (kEq) (literalString (literalChar) (literalChar))))
+    (declConst (identifier)
+      (defaultValue (kEq) (literalString (literalChar) (literalChar) (literalChar) (literalChar))))))
+
 ===
 Array initializer
 ===
